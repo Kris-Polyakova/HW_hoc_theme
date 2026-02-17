@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+}
+
+.container{
+  height: 100vh;
+  width: 100%;
+  font-family: 'Arial, sans-serif';
+  transition: background-color 0.3s, color 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: gray;
+}
+
+.btn, .theme-btn {
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  transition: all 0.3s;
+  height: 45px;
+  width: 280px;
+}
+
+.btn {
+  color: black;
+  background-color: lightgray;
+}
+
+.btn:hover {
+  cursor: pointer;
+}
+
+.theme-btn:hover {
+  cursor: pointer;
+}
